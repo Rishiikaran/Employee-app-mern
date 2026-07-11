@@ -4,6 +4,9 @@ firstName: String,
 lastName: String,
 email: String,
 phoneNumber: Number,
+hireDate: String,
+JobID:String,
+Salary: Number,
 
 });
 module.exports = mongoose.model(
